@@ -202,7 +202,7 @@ section {
 }
 section#hero {
   background: linear-gradient(rgba(26, 26, 64, 0.9), rgba(26, 26, 64, 0.9)),
-    url("/assets/background_image.jpg");
+    url("assets/background_image.jpg");
   padding-bottom: 4px;
   background-size: cover;
   background-position: top;
@@ -332,4 +332,53 @@ button[type="submit"]:hover {
 /* footer section */
 section#footer {
   padding: var(--space-l) var(--space-l);
+}
+
+/* Portfolio customization */
+
+/* Make skill labels look like badges */
+.work_logos {
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.work_logos li {
+  background-color: #ffffff;
+  color: #1a1a40;
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Improve About section readability */
+.about_content {
+  transform: none;
+  gap: 30px;
+}
+
+.about_content p {
+  line-height: 1.7;
+}
+
+/* Improve navigation spacing */
+.site_header_nav ul {
+  gap: 30px;
+}
+
+/* Make the portfolio responsive */
+@media (max-width: 600px) {
+  .about_content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero_social {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .site_header_nav ul {
+    gap: 15px;
+  }
 }
